@@ -1,6 +1,6 @@
 # TimeVariance — Local Business Software Studio
 
-A full-stack **MERN** (MongoDB, Express.js, React, Node.js) portfolio and lead-generation website for **TimeVariance**, built by **Samyak Pusate**, **Shamik Modak**, and **Shlok Bhoyar**.
+A full-stack **MERN** (MongoDB, Express.js, React, Node.js) portfolio.
 
 ## Folder Structure
 
